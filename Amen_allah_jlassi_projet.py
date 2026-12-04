@@ -57,12 +57,13 @@ def modifier_tache(taches):
         print("Tache modifiee.")
 def afficher_menu():
     print()
-    print("GESTIONNAIRE DE TACHES")
-    print("1 : ajouter une tache")
-    print("2 : afficher les taches")
-    print("3 : rechercher une tache")
-    print("4 : modifier une tache")
-    print("0 : quitter")
+    print("\n--- GESTION DES TACHES (V2) ---")
+        print("1. Ajouter")
+        print("2. Afficher")
+        print("3. Rechercher")
+        print("4. Modifier")
+        print("5. Supprimer")
+        print("0. Quitter")
 
 def modifier_tache():
     afficher_taches()
@@ -96,14 +97,16 @@ def main():
     while choix != 0:
         afficher_menu()
         choix = saisir_entier("Votre choix : ")
-        if choix == 1:
-            ajouter_tache(taches)
-        elif choix == 2:
-            afficher_taches(taches)
-        elif choix == 3:
-            rechercher_tache(taches)
-        elif choix == 4:
-            modifier_tache(taches)
+        if choix == "1":
+            ajouter_tache()
+        elif choix == "2":
+            afficher_taches()
+        elif choix == "3":
+            rechercher_tache()
+        elif choix == "4":
+            modifier_tache()
+        elif choix == "5":
+            supprimer_tache()
         elif choix == 0:
             print("Au revoir !")
         else:
