@@ -90,6 +90,13 @@ def supprimer_tache():
     else:
         print("Suppression annulee.")
 
+def terminer_tache():
+    afficher_taches()
+    i = choisir_numero()
+    if i is None:
+        return
+    taches[i]["terminee"] = True
+    print("Tache marquee comme terminee.")
 
 def main():
     taches = []
@@ -107,6 +114,8 @@ def main():
             modifier_tache()
         elif choix == "5":
             supprimer_tache()
+        elif choix == "6":
+            terminer_tache()
         elif choix == 0:
             print("Au revoir !")
         else:
