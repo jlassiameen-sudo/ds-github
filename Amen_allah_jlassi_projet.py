@@ -63,6 +63,7 @@ def afficher_menu():
         print("3. Rechercher")
         print("4. Modifier")
         print("5. Supprimer")
+        print("6. marque comme termine")
         print("0. Quitter")
 
 def modifier_tache():
