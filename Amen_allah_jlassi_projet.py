@@ -64,6 +64,30 @@ def afficher_menu():
     print("4 : modifier une tache")
     print("0 : quitter")
 
+def modifier_tache():
+    afficher_taches()
+    i = choisir_numero()
+    if i is None:
+        return
+    nouveau = input("Nouveau titre : ").strip()
+    if nouveau:
+        taches[i]["titre"] = nouveau
+        print("Tache modifiee.")
+    else:
+        print("Le titre ne peut pas etre vide.")
+
+
+def supprimer_tache():
+    afficher_taches()
+    i = choisir_numero()
+    if i is None:
+        return
+    rep = input(f"Supprimer '{taches[i]['titre']}' ? (o/n) : ").strip().lower()
+    if rep == "o":
+        taches.pop(i)
+        print("Tache supprimee.")
+    else:
+        print("Suppression annulee.")
 
 
 def main():
